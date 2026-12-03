@@ -12,7 +12,7 @@ namespace {
 
 class $modify(HoldJumpGameLayer, GJBaseGameLayer) {
     void handleButton(bool down, int button, bool isPlayer1) {
-        if (holdingJump && PlayLayer::get() == this && !down &&
+        if (holdingJump && static_cast<GJBaseGameLayer*>(PlayLayer::get()) == this && !down &&
             button == static_cast<int>(PlayerButton::Jump) && isPlayer1) {
             return;
         }
