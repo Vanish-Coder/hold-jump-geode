@@ -1,0 +1,23 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
+	},
+	"version": "1.0.0",
+	"id": "vanishcoder.hold-jump",
+	"name": "Hold Jump Toggle",
+	"developer": "Vanish-Coder",
+	"description": "Toggle a key to hold the jump button for you until you press it again",
+	"repository": "https://github.com/Vanish-Coder/hold-jump-geode",
+	"settings": {
+		"toggle-hold-keybind": {
+			"type": "keybind",
+			"name": "Toggle Hold Jump",
+			"default": "'",
+			"category": "gameplay",
+			"description": "Press this key to start holding the jump button. Press it again to release."
+		}
+	}
+}
