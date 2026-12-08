@@ -13,4 +13,4 @@ cmake --build build --config Release
 
 The resulting `.geode` package can be installed via Geode's mod loader. This mod targets Geometry Dash 2.2091 on Windows, macOS and Android.
 
-**Lets you use a keybind to toggle the hold button in GD.**
+**Lets you use a keybind to toggle the hold button in GD. Only available for macOS at the moment, with alpha Windows (and thus Linux) builds coming soon.**
